@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Archive — Gustavo M. Carlos</title>
+  <meta name="description" content="Earlier university and high school software projects by Gustavo M. Carlos (2017–2022).">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
+</head>
+
+<body>
+  <main class="page">
+    <a class="back-link" href="index.html">&larr; Back to home</a>
+
+    <header class="hero" style="margin-bottom: 8px;">
+      <div class="identity">
+        <div>
+          <h1>Project Archive</h1>
+        </div>
+      </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme"
+        title="Toggle color theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"></svg>
+      </button>
+    </header>
+
+    <p class="archive-intro">
+      Earlier coursework and toy projects from university (2019&ndash;2022) and high school (2017&ndash;2018),
+      kept here for historical context.
+    </p>
+
+    <section aria-labelledby="uni-heading">
+      <div class="section-header">
+        <h2 id="uni-heading">University Coursework (2019&ndash;2022)</h2>
+      </div>
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">SpaceWars</h3>
+            <a class="project-link" href="https://github.com/gustavoM32/SpaceWars" target="_blank"
+              rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+          <p class="project-desc">
+            A space shooter game developed in C with two classmates using an X11 graphics library. I focused on
+            object motion, gravity simulation, collision detection, and a simple AI opponent.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Digit Classifier (MNIST)</h3>
+            <span class="project-meta">Machine Learning &middot; USP</span>
+          </div>
+          <p class="project-desc">
+            Jupyter notebook comparing Logistic Regression, Neural Networks, and Support Vector Machines on the
+            MNIST dataset using scikit-learn, NumPy, and Matplotlib. The SVM model reached 98.27% F1-score on
+            the test split.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Finances App (Android Studio)</h3>
+            <a class="project-link" href="https://github.com/gustavoM32/mac0463-finances-2" target="_blank"
+              rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+          <p class="project-desc">
+            Second version of a personal finance app built for Mobile Computing, adding Maps SDK integration and
+            Firebase notifications alongside user authentication and OpenWeatherMap API data.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Finances App (Expo / React Native)</h3>
+            <a class="project-link" href="https://github.com/gustavoM32/mac0463-finances" target="_blank"
+              rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+          <p class="project-desc">
+            First version of the Mobile Computing personal finance app built with React Native and Expo,
+            including user login and OpenWeatherMap API integration.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section aria-labelledby="js-heading">
+      <div class="section-header">
+        <h2 id="js-heading">Early JavaScript Demos (2017&ndash;2018)</h2>
+      </div>
+      <p class="section-sub">
+        Interactive sketches built with Processing.js while learning JavaScript in high school (UI in Portuguese).
+      </p>
+      <div class="project-list">
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Good Morning, Seniors!</h3>
+            <a class="project-link" href="projects/bom-dia-terceirao/bom-dia.html" target="_blank"
+              rel="noopener noreferrer">View &nearr;</a>
+          </div>
+          <p class="project-desc">
+            A classroom projector screensaver dashboard showing current classes, upcoming exams, birthdays, and
+            a countdown to the end of my senior year of high school.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Productivity Tool</h3>
+            <a class="project-link" href="projects/produtividade/Produtividade.html" target="_blank"
+              rel="noopener noreferrer">View &nearr;</a>
+          </div>
+          <p class="project-desc">
+            A radial dashboard to track weekly time spent across tasks and goals.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Physics Collision Tests</h3>
+            <a class="project-link" href="projects/colision/Colision.html" target="_blank"
+              rel="noopener noreferrer">View &nearr;</a>
+          </div>
+          <p class="project-desc">
+            Interactive 2D simulation of elastic collisions: click and drag to launch spheres with momentum.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Sorting Visualization</h3>
+            <a class="project-link" href="projects/sorts/Sorts.html" target="_blank"
+              rel="noopener noreferrer">View &nearr;</a>
+          </div>
+          <p class="project-desc">
+            Visual comparison of random sort followed by bubble sort.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Hit Detection</h3>
+            <a class="project-link" href="projects/hit-detection/0.2.3.html" target="_blank"
+              rel="noopener noreferrer">Play &nearr;</a>
+          </div>
+          <p class="project-desc">
+            A small minigame that grew out of experimenting with hit detection in JavaScript.
+          </p>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Tic-Tac-Toe</h3>
+            <a class="project-link" href="projects/jogo-da-velha/0.3.html" target="_blank"
+              rel="noopener noreferrer">Play &nearr;</a>
+          </div>
+          <p class="project-desc">
+            A classic two-player tic-tac-toe game with undo and score tracking.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Gustavo M. Carlos</span>
+      <a href="index.html">Home</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("themeToggle");
+      const icon = document.getElementById("themeIcon");
+      const mq = window.matchMedia("(prefers-color-scheme: dark)");
+
+      function currentTheme() {
+        const attr = document.documentElement.getAttribute("data-theme");
+        if (attr === "light" || attr === "dark") return attr;
+        return mq.matches ? "dark" : "light";
+      }
+
+      function renderIcon() {
+        const isDark = currentTheme() === "dark";
+        icon.innerHTML = isDark
+          ? '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      }
+
+      btn.addEventListener("click", function () {
+        const next = currentTheme() === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("theme", next);
+        renderIcon();
+      });
+
+      mq.addEventListener("change", renderIcon);
+      renderIcon();
+    })();
+  </script>
+</body>
+
+</html>

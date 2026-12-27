@@ -3,70 +3,258 @@
 
 <head>
   <meta charset="utf-8">
-  <title>Gustavo M. Carlos</title> <!-- CSS only -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
-    integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
-  <script src="https://kit.fontawesome.com/d097340cbe.js" crossorigin="anonymous"></script>
-  <link rel="stylesheet" href="index.css">
-  <script src="https://code.jquery.com/jquery-3.6.0.min.js"
-    integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gustavo M. Carlos — Software Engineer</title>
+  <meta name="description"
+    content="Software Engineer at Google focused on large-scale platforms, internal tooling, intelligent automation, and applied AI / agentic systems.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      const saved = localStorage.getItem("theme");
+      if (saved === "light" || saved === "dark") {
+        document.documentElement.setAttribute("data-theme", saved);
+      }
+    })();
+  </script>
 </head>
 
 <body>
-  <div class="header">
-    <div class="container d-flex justify-content-center flex-row align-items-end mb-5" style="height: 250px">
-      <div class="row">
-        <img src="gustavo.jpg" class="rounded-circle mx-auto d-block" alt="My picture" style="width: 180px">
-        <h1 class="text-center">Gustavo M. Carlos</h1>
+  <main class="page">
+    <header class="hero">
+      <div class="identity">
+        <img src="gustavo.jpg" alt="Gustavo M. Carlos" class="avatar">
+        <div>
+          <h1>Gustavo M. Carlos</h1>
+          <p class="role">Software Engineer at Google &middot; São Paulo, Brazil</p>
+        </div>
       </div>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle color theme"
+        title="Toggle color theme">
+        <svg id="themeIcon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+      </button>
+    </header>
+
+    <div class="bio">
+      <p>
+        I am a Software Engineer at Google with 3+ years of experience working on large-scale platforms,
+        internal tooling, and automation.
+      </p>
+      <p>
+        My main interest is building systematic solutions to complex problems: creating intuitive tools and
+        automated workflows that simplify hard processes and let engineers focus on higher-leverage work.
+        More recently, I have been focused on <strong>applied AI and agentic systems</strong>, exploring how
+        LLMs and autonomous workflows can be integrated into real engineering environments in practical,
+        reliable ways.
+      </p>
     </div>
-  </div>
-  <div class="container">
-    <div class="row justify-content-center">
-      <div class="col-10">
-        <div class="container">
-          <div class="row mb-4">
-            <p>
-              I just completed my bachelor's degree in Computer Science at the <a
-                href="https://www5.usp.br/">University of São Paulo</a>.</p>
-            <p>
-              I have been passionate about data structures and algorithms since the beginning of the course, so I
-              actively participated in programming competitions. You can check my <a
-                href="https://codeforces.com/profile/gustavo_m32">Codeforces profile</a>, the platform I used the most
-              for competitive programming.</p>
-            <p>
-              I also have a strong interest in Software Engineering, specially when applied to creating tools to help
-              streamline tasks and simplify complex processes.</p>
-            <p>
-              If you need to reach me, you can send me an email at <a
-                href="mailto:gustavo.dmcarlos@gmail.com">gustavo.dmcarlos@gmail.com</a>. In the next section, you can
-              see the projects I've worked on.
+
+    <nav class="links" aria-label="Profile links">
+      <a class="link-pill" href="https://github.com/gustavoM32" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1-.02-1.96-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.47.11-3.06 0 0 .97-.31 3.17 1.18a10.97 10.97 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.77.11 3.06.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.42.36.79 1.06.79 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z" />
+        </svg>
+        GitHub
+      </a>
+      <a class="link-pill" href="https://www.linkedin.com/in/gustavo-dmc" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M4.98 3.5a2.49 2.49 0 1 0 0 4.98 2.49 2.49 0 0 0 0-4.98zM3 9h4v12H3zm7 0h3.8v1.64h.05c.53-1 1.82-2.06 3.75-2.06 4.01 0 4.75 2.64 4.75 6.07V21h-4v-5.58c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94V21h-4z" />
+        </svg>
+        LinkedIn
+      </a>
+      <a class="link-pill" href="mailto:gustavo.dmcarlos@gmail.com">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round" aria-hidden="true">
+          <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+          <path d="m22 7-10 6L2 7"></path>
+        </svg>
+        Email
+      </a>
+    </nav>
+
+    <section aria-labelledby="experience-heading">
+      <div class="section-header">
+        <h2 id="experience-heading">Experience &amp; Background</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-date">2026 &ndash; Present</div>
+          <div>
+            <p class="timeline-title">Software Engineer III <span class="timeline-org">&middot; Google</span></p>
+            <p class="timeline-desc">
+              Working on User Protection infrastructure, focusing on large-scale platform migrations, internal
+              tooling, and AI-assisted workflow automation.
             </p>
-            <div class="row justify-content-center link-row">
-              <div class="col d-flex justify-content-center">
-                <a href="https://www.github.com/gustavoM32" target="_blank"><i class="fab fa-github-square mr-2"></i>
-                  GitHub</a>
-              </div>
-              <div class="col d-flex justify-content-center">
-                <a href="https://www.linkedin.com/in/gustavo-dmc" target="_blank"><i class="fab fa-linkedin"></i>
-                  LinkedIn</a>
-              </div>
-              <div class="col d-flex justify-content-center">
-                <a href="gustavodmcarlos-resume.pdf" target="_blank"><i class="fa-solid fa-id-badge"></i>
-                  Résumé</a>
-              </div>
-            </div>
           </div>
-          <div class="row" id="projects">
-            <h2 class="text-center">Projects</h2>
-            <!-- project categories -->
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2023 &ndash; 2026</div>
+          <div>
+            <p class="timeline-title">Software Engineer II <span class="timeline-org">&middot; Google</span></p>
+            <p class="timeline-desc">
+              Worked on User Protection infrastructure, supporting internal client migrations, maintaining core
+              components, and building CLI tooling to automate platform onboarding.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2022</div>
+          <div>
+            <p class="timeline-title">Software Engineer Intern <span class="timeline-org">&middot; Google</span></p>
+            <p class="timeline-desc">
+              Built an internal UI to develop, run, and persist automated tests for scripts generating internal
+              interfaces, using Java, Protocol Buffers, RPC, and Bazel.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2020 &ndash; 2021</div>
+          <div>
+            <p class="timeline-title">Undergraduate Researcher <span class="timeline-org">&middot; University of São Paulo</span></p>
+            <p class="timeline-desc">
+              FAPESP-sponsored research on InternaSUS, an analytics dashboard over 1M+ Brazilian public health
+              hospitalization records. Co-authored a VAHC 2020 workshop paper.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <div class="timeline-date">2019 &ndash; 2023</div>
+          <div>
+            <p class="timeline-title">B.Sc. in Computer Science <span class="timeline-org">&middot; <a href="https://www5.usp.br/" target="_blank" rel="noopener noreferrer">University of São Paulo (USP)</a></span></p>
+            <p class="timeline-desc">
+              Strong foundation in mathematics, algorithms, and competitive programming: two-time OBMEP Gold
+              Medalist (2017, 2018) and 1st place in the São Paulo ACM-ICPC Subregional (2021).
+            </p>
           </div>
         </div>
       </div>
-    </div>
-  </div>
-  <script type="text/javascript" src="projectsData.js"></script>
-  <script type="text/javascript" src="projects.js"></script>
+    </section>
+
+    <section aria-labelledby="projects-heading">
+      <div class="section-header">
+        <h2 id="projects-heading">Selected Projects</h2>
+      </div>
+      <div class="project-list">
+        <article class="project-card featured">
+          <div class="project-top">
+            <h3 class="project-title">HyperMind</h3>
+            <span class="project-meta">Personal &middot; Ongoing</span>
+          </div>
+          <p class="project-desc">
+            An AI-native personal knowledge and agentic workflow system built on top of a local Markdown
+            hypertext vault. Combines custom agent skills, persistent hypertext memory, and structured context
+            retrieval to turn personal notes into an active reasoning and workflow assistant, while keeping
+            strict local privacy boundaries.
+          </p>
+          <div class="tags">
+            <span class="tag">Applied AI</span>
+            <span class="tag">AI Agents</span>
+            <span class="tag">Workflow Automation</span>
+            <span class="tag">Hypertext PKM</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">InternaSUS</h3>
+            <a class="project-link" href="https://gitlab.com/interscity/health-dashboard/internasus/-/tree/master"
+              target="_blank" rel="noopener noreferrer">GitLab &nearr;</a>
+          </div>
+          <p class="project-desc">
+            Public health visualization platform built with the InterSCity research group at USP to explore and
+            filter over one million hospitalization records from Brazil's National Health Service (SUS).
+            Co-authored an article presented at the Visual Analytics in Healthcare (VAHC 2020) workshop.
+          </p>
+          <div class="tags">
+            <span class="tag">Ruby on Rails</span>
+            <span class="tag">PostgreSQL</span>
+            <span class="tag">Data Visualization</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Competitive Programming Study App</h3>
+            <a class="project-link" href="https://github.com/gustavoM32/competitive-programming-app" target="_blank"
+              rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+          <p class="project-desc">
+            Undergraduate thesis project: a full-stack web application designed to organize study routines and
+            track problem-solving progress for programming competitions, integrated with the Codeforces API.
+          </p>
+          <div class="tags">
+            <span class="tag">Kotlin</span>
+            <span class="tag">Spring</span>
+            <span class="tag">React</span>
+            <span class="tag">TypeScript</span>
+            <span class="tag">MongoDB</span>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-top">
+            <h3 class="project-title">Objetivos CLI</h3>
+            <a class="project-link" href="https://github.com/gustavoM32/ObjetivosCLI" target="_blank"
+              rel="noopener noreferrer">GitHub &nearr;</a>
+          </div>
+          <p class="project-desc">
+            A command-line tool originally written in C and rewritten in C++ to organize personal goals and
+            tasks &mdash; an early exploration of building lightweight personal productivity tooling.
+          </p>
+          <div class="tags">
+            <span class="tag">C++</span>
+            <span class="tag">CLI</span>
+          </div>
+        </article>
+      </div>
+
+      <a class="archive-cta" href="archive.html">View earlier university &amp; high school projects (2017&ndash;2022) &rarr;</a>
+    </section>
+
+    <footer>
+      <span>&copy; 2026 Gustavo M. Carlos</span>
+      <a href="mailto:gustavo.dmcarlos@gmail.com">gustavo.dmcarlos@gmail.com</a>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("themeToggle");
+      const icon = document.getElementById("themeIcon");
+      const mq = window.matchMedia("(prefers-color-scheme: dark)");
+
+      function currentTheme() {
+        const attr = document.documentElement.getAttribute("data-theme");
+        if (attr === "light" || attr === "dark") return attr;
+        return mq.matches ? "dark" : "light";
+      }
+
+      function renderIcon() {
+        const isDark = currentTheme() === "dark";
+        icon.innerHTML = isDark
+          ? '<circle cx="12" cy="12" r="4"></circle><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>'
+          : '<path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>';
+      }
+
+      btn.addEventListener("click", function () {
+        const next = currentTheme() === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("theme", next);
+        renderIcon();
+      });
+
+      mq.addEventListener("change", renderIcon);
+      renderIcon();
+    })();
+  </script>
 </body>
 
 </html>
